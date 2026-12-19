@@ -1,0 +1,28 @@
+{
+  "inventory": [
+    {
+      "MaterialTitle": {
+        "Name": "ADJUSTABLE VOLTAGE REGULATOR (LDO)",
+        "PN": "L78H05D",
+        "MF": "TAIWAN SEMI"
+      },
+      "MID": "MID20396",
+      "MD": "3-Terminal Adjustable Positive Voltage Regulator - TO-252\r\n\r\n• Output voltage range: 1.25 V – 37 V (reference voltage typically 1.25 V)\n• Max input voltage (\\(V_{IN}\\)): 40 V\n• Output current by package: Up to 1.5 A (TO-220 / TO-263); up to 500 mA (TO-252 / SOT-223)\n• Minimum load current for regulation: Typically 3.5 mA (up to 10 mA max at \\(V_{IN} - V_{OUT} = 40\\text{ V}\\))\n• Regulation (typical): Line ~0.01%/V, Load ~0.1%\n• Operating junction temperature: 0 °C to +125 °C (datasheet variants note -20 °C to +150 °C limits)",
+      "MT": "Electronic Material",
+      "MQNT": 9,
+      "MCost": 35.81,
+      "MQATG": "#CLASS_0",
+      "ML": "150",
+      "MDS": "https://docs.google.com/viewerng/viewer?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmylab2025%2FMID20396%2Fmain%2FTS317_E15-1918513.pdf",
+      "MAF1": "",
+      "MAF2": "",
+      "MAF3": "",
+      "MAF4": "",
+      "MAF5": "",
+      "MR": "",
+      "MaterialImages": [
+        "https://raw.githubusercontent.com/mylab2025/MID20396/main/IMG_20261219_151138.jpg"
+      ]
+    }
+  ]
+}
